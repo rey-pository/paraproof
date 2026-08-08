@@ -280,7 +280,7 @@ export default function DeployPanel({ entryPoint, sourceCode, analysis, onLog, o
               target="_blank"
               rel="noreferrer"
               className="w-full flex items-center justify-center gap-1.5 px-3 py-2 rounded-md text-[12px] bg-[#12151b] border border-[#1e222a] text-[#d7dce1] hover:border-[#2b3038]"
-            >
+            >git
               View on Monad Explorer
               <IconExternal />
             </a>
